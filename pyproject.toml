@@ -1,0 +1,56 @@
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mzi-mesh-layout"
+version = "0.1.0"
+description = "Automated GDS layout generation for MZI interferometer meshes using gdsfactory"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [
+    {name = "Kok-Wei Bong", email = "bongkokwei@gmail.com"},
+]
+keywords = [
+    "photonics",
+    "interferometer",
+    "mzi",
+    "gds",
+    "gdsfactory",
+    "layout",
+    "clements-decomposition",
+    "photonic-integrated-circuit",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Physics",
+]
+dependencies = [
+    "numpy",
+    "scipy",
+    "gdsfactory>=7.0",
+    "matplotlib",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=6.0",
+    "black",
+    "ruff",
+]
+
+[project.urls]
+Homepage = "https://github.com/bongkokwei/mzi-mesh-layout"
+Repository = "https://github.com/bongkokwei/mzi-mesh-layout"
+"Bug Tracker" = "https://github.com/bongkokwei/mzi-mesh-layout/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["mzi_mesh_layout*"]
